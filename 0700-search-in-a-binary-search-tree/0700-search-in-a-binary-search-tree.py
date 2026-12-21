@@ -8,17 +8,14 @@ class Solution:
     def searchBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
 
         if root == None:
-            return 
+            return None
 
-        elif root.val == val:
-
+        if val == root.val:
             return root 
 
         elif val < root.val:
-
-            return self.searchBST(root.left,val)
-
+            return self.searchBST(root.left, val) 
+            
         else:
-
-            return self.searchBST(root.right,val)
+            return self.searchBST(root.right, val)
         
