@@ -19,6 +19,7 @@
 | [0344-reverse-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/EmonH10/LeetCode-DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/EmonH10/LeetCode-DSA/tree/master/0443-string-compression) |
+| [0455-assign-cookies](https://github.com/EmonH10/LeetCode-DSA/tree/master/0455-assign-cookies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/EmonH10/LeetCode-DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/EmonH10/LeetCode-DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/EmonH10/LeetCode-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -143,6 +144,7 @@
 | [0287-find-the-duplicate-number](https://github.com/EmonH10/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/EmonH10/LeetCode-DSA/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/EmonH10/LeetCode-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/EmonH10/LeetCode-DSA/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/EmonH10/LeetCode-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/EmonH10/LeetCode-DSA/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/EmonH10/LeetCode-DSA/tree/master/0724-find-pivot-index) |
@@ -182,6 +184,7 @@
 | [0045-jump-game-ii](https://github.com/EmonH10/LeetCode-DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/EmonH10/LeetCode-DSA/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/EmonH10/LeetCode-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/EmonH10/LeetCode-DSA/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/EmonH10/LeetCode-DSA/tree/master/0605-can-place-flowers) |
 ## Recursion
 |  |
@@ -261,6 +264,7 @@
 | [0229-majority-element-ii](https://github.com/EmonH10/LeetCode-DSA/tree/master/0229-majority-element-ii) |
 | [0414-third-maximum-number](https://github.com/EmonH10/LeetCode-DSA/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/EmonH10/LeetCode-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/EmonH10/LeetCode-DSA/tree/master/0455-assign-cookies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/EmonH10/LeetCode-DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Divide and Conquer
 |  |
@@ -289,6 +293,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/EmonH10/LeetCode-DSA/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/EmonH10/LeetCode-DSA/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
