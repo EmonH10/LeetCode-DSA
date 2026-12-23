@@ -128,6 +128,7 @@
 | [0049-group-anagrams](https://github.com/EmonH10/LeetCode-DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/EmonH10/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/EmonH10/LeetCode-DSA/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/EmonH10/LeetCode-DSA/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/EmonH10/LeetCode-DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/EmonH10/LeetCode-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/EmonH10/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
@@ -259,6 +260,7 @@
 | ------- |
 | [0018-4sum](https://github.com/EmonH10/LeetCode-DSA/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/EmonH10/LeetCode-DSA/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/EmonH10/LeetCode-DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/EmonH10/LeetCode-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/EmonH10/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/EmonH10/LeetCode-DSA/tree/master/0229-majority-element-ii) |
@@ -292,6 +294,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/EmonH10/LeetCode-DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/EmonH10/LeetCode-DSA/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/EmonH10/LeetCode-DSA/tree/master/0455-assign-cookies) |
 ## Bubble Sort
