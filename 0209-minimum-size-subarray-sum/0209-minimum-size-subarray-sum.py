@@ -1,20 +1,26 @@
 class Solution:
     def minSubArrayLen(self, target: int, nums: list[int]) -> int:
 
+        i = 0
         currentSum = 0
-        minimum = float("inf")
-        l = 0
+        length = float("inf")
+        minLength = float("inf")
 
-        for r in range(0,len(nums)):
+        for j in range(0,len(nums)):
 
-            currentSum += nums[r]
-            while(currentSum>=target):
-                minimum = min(minimum,r-l+1)
-                currentSum = currentSum - nums[l]
-                l+=1
+            currentSum += nums[j]
 
-        if minimum == float("inf"):
+            while(i<=j and currentSum >= target):
+                length = j-i+1
+                currentSum -= nums[i]
+                i+=1
+
+            minLength = min(minLength, length)
+            print(minLength)
+
+        if minLength == float("inf"):
             return 0
 
-        return minimum
+        return minLength
+
         
