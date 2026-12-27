@@ -158,6 +158,7 @@
 | [0605-can-place-flowers](https://github.com/EmonH10/LeetCode-DSA/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/EmonH10/LeetCode-DSA/tree/master/0724-find-pivot-index) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/EmonH10/LeetCode-DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1732-find-the-highest-altitude](https://github.com/EmonH10/LeetCode-DSA/tree/master/1732-find-the-highest-altitude) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/EmonH10/LeetCode-DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/EmonH10/LeetCode-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/EmonH10/LeetCode-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -243,6 +244,7 @@
 | [0238-product-of-array-except-self](https://github.com/EmonH10/LeetCode-DSA/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/EmonH10/LeetCode-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/EmonH10/LeetCode-DSA/tree/master/0724-find-pivot-index) |
+| [1732-find-the-highest-altitude](https://github.com/EmonH10/LeetCode-DSA/tree/master/1732-find-the-highest-altitude) |
 ## Dynamic Programming
 |  |
 | ------- |
