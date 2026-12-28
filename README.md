@@ -42,6 +42,7 @@
 | [0392-is-subsequence](https://github.com/EmonH10/LeetCode-DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/EmonH10/LeetCode-DSA/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/0567-permutation-in-string) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/EmonH10/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/EmonH10/LeetCode-DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/EmonH10/LeetCode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
@@ -76,6 +77,7 @@
 | [0189-rotate-array](https://github.com/EmonH10/LeetCode-DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/EmonH10/LeetCode-DSA/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/EmonH10/LeetCode-DSA/tree/master/0231-power-of-two) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/EmonH10/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/EmonH10/LeetCode-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/EmonH10/LeetCode-DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
@@ -369,4 +371,12 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/EmonH10/LeetCode-DSA/tree/master/0070-climbing-stairs) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/EmonH10/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/EmonH10/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
