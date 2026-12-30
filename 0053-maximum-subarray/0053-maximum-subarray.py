@@ -8,10 +8,13 @@ class Solution:
 
             currentSum += nums[i]
 
-            maximumSum = max(maximumSum,currentSum)
+            maximumSum  = max(maximumSum, currentSum)
 
             if currentSum < 0:
                 currentSum = 0
 
         return maximumSum
+            
+
+            
         
