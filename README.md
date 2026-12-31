@@ -40,6 +40,7 @@
 | [0383-ransom-note](https://github.com/EmonH10/LeetCode-DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/EmonH10/LeetCode-DSA/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/EmonH10/LeetCode-DSA/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/0567-permutation-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/EmonH10/LeetCode-DSA/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -181,6 +182,7 @@
 | [0020-valid-parentheses](https://github.com/EmonH10/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/EmonH10/LeetCode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/EmonH10/LeetCode-DSA/tree/master/0155-min-stack) |
+| [0394-decode-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/EmonH10/LeetCode-DSA/tree/master/0735-asteroid-collision) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/EmonH10/LeetCode-DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/EmonH10/LeetCode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -210,6 +212,7 @@
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/EmonH10/LeetCode-DSA/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/EmonH10/LeetCode-DSA/tree/master/0231-power-of-two) |
+| [0394-decode-string](https://github.com/EmonH10/LeetCode-DSA/tree/master/0394-decode-string) |
 ## Hash Table
 |  |
 | ------- |
