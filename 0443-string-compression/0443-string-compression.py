@@ -1,25 +1,43 @@
 class Solution:
-    def compress(self, strs: List[str]) -> int:
-        n = len(strs)
-        i = 0
-        j = 0
+    def compress(self, nums: list[str]) -> int:
 
-        while(i<n):
-            element = strs[i]
+        index = 0
+        i = 0
+        while(i<len(nums) and index< len(nums)):
+            
+            char = nums[i]
             count = 0
-            while(i<n and element == strs[i]):
+            while(i<len(nums) and char == nums[i]):
                 count += 1
                 i+=1
+            
+            nums[index] = char
+            index += 1
 
-            strs[j] = element
-            j+=1
-            if count>1 and count<10:
-                strs[j] = str(count)
-                j+=1
-            if count>9:
-                count = str(count)
-                for element in count:
-                    strs[j] = element
-                    j += 1
+            if(count>1 and count<10):
+                nums[index] = str(count)
+                index += 1
 
-        return j
+            elif(count>= 10):
+                res = []
+                while(count>0):
+                    res.append(count%10)
+                    count = count//10
+
+                res.reverse()
+                for j in range(0,len(res)):
+                    nums[index] = str(res[j])
+                    index += 1
+
+        return index
+
+
+
+            
+
+
+        pritn
+
+
+
+        
